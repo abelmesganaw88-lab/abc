@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Production</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* FIX FOOTER */
+body{
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+.section{
+  flex:1;
+  padding-top:100px;
+}
+
+/* GRID */
+.row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+  margin-bottom:60px;
+}
+
+/* REVERSE ROW */
+.row.reverse{
+  direction:rtl;
+}
+.row.reverse div{
+  direction:ltr;
+}
+
+/* IMAGE */
+.row img{
+  width:100%;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.row img:hover{
+  transform:scale(1.05);
+}
+
+/* TEXT */
+.row p{
+  line-height:1.7;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .row{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+
+</head>
+<body>
+
+  <input type="checkbox" id="menu-toggle">
+
+<header class="header">
+  <nav class="nav container">
+
+    <h2 class="logo">Abel</h2>
+
+    <label for="menu-toggle" class="menu-btn">☰</label>
+
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="production.html">Production</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<section class="section container">
+<h1 style="margin-bottom:40px;">Football Streaming</h1>
+
+<!-- ROW 1 -->
+<div class="row">
+  <div>
+    <p>
+      Today, football fans enjoy matches using mobile apps such as Yacine TV and Cricfy TV.
+      These apps allow people to stream live matches directly on their phones, making it easy
+      to follow games anytime and anywhere. Whether at home, school, or outside, fans can stay
+      connected to their favorite teams and players without needing a television.
+    </p>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc" alt="Football Player">
+  </div>
+</div>
+
+<!-- ROW 2 -->
+<div class="row reverse">
+  <div>
+    <p>
+      In addition to these apps, there are official and legal streaming platforms that provide
+      high-quality football content. These platforms ensure better video quality, reliable
+      service, and support for clubs and players. Watching football legally helps the sports
+      industry grow and gives fans a better and safer experience.
+    </p>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6" alt="Football Stadium">
+  </div>
+</div>
+
+<!-- ROW 3 -->
+<div class="row">
+  <div>
+    <p>
+      Technology has completely changed how people watch football today. Fans are no longer
+      limited to watching matches on TV. With smartphones and internet access, they can stream,
+      watch highlights, and follow live scores instantly. This makes football more accessible
+      and enjoyable for millions of people around the world.
+    </p>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2" alt="Football Match">
+  </div>
+</div>
+
+</section>
+
+<footer>
+  <p>© 2026 Abel Meseganaw</p>
+</footer>
+
+</body>
+</html>

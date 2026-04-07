@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* FIX FOOTER */
+body{
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+.section{
+  flex:1;
+  padding-top:100px;
+}
+
+/* FORM */
+.form-box{
+  max-width:500px;
+  margin:auto;
+  background:rgba(255,255,255,0.05);
+  padding:30px;
+  border-radius:15px;
+  backdrop-filter:blur(10px);
+}
+
+.form-box input,
+.form-box textarea{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  border-radius:6px;
+}
+
+.form-box button{
+  margin-top:15px;
+  width:100%;
+  padding:12px;
+  background:#22C55E;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.form-box button:hover{
+  transform:scale(1.05);
+}
+
+/* POPUP */
+.popup{
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%) scale(0);
+  background:#020617;
+  color:white;
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+  z-index:1000;
+  transition:0.3s;
+}
+
+.popup.active{
+  transform:translate(-50%,-50%) scale(1);
+}
+
+.popup button{
+  margin-top:15px;
+  padding:10px 20px;
+  border:none;
+  background:#38BDF8;
+  color:#020617;
+  border-radius:6px;
+}
+
+/* OVERLAY */
+.overlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.7);
+  display:none;
+  z-index:999;
+}
+
+.overlay.active{
+  display:block;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+  color:#38BDF8;
+}
+
+</style>
+
+</head>
+<body>
+
+  <input type="checkbox" id="menu-toggle">
+
+<header class="header">
+  <nav class="nav container">
+
+    <h2 class="logo">Abel</h2>
+
+    <label for="menu-toggle" class="menu-btn">☰</label>
+
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="production.html">Production</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<section class="section container">
+
+<h1>Register</h1>
+
+
+<form class="form-box" action="https://formspree.io/f/xqegwvow" method="POST" onsubmit="showPopup()">
+
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="text" name="phone" placeholder="Phone Number" required>
+  <input type="email" name="email" placeholder="Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">Submit</button>
+
+</form>
+
+</section>
+
+<!-- POPUP -->
+<div class="overlay" id="overlay"></div>
+
+<div class="popup" id="popup">
+  <h2>Message Sent!</h2>
+  <p>Thank you for contacting me. I will respond as soon as possible.</p>
+  <button onclick="closePopup()">OK</button>
+</div>
+
+<footer>
+  <p>© 2026 Abel Meseganaw</p>
+</footer>
+
+<script>
+
+function showPopup(){
+  document.getElementById("popup").classList.add("active");
+  document.getElementById("overlay").classList.add("active");
+}
+
+function closePopup(){
+  document.getElementById("popup").classList.remove("active");
+  document.getElementById("overlay").classList.remove("active");
+}
+
+</script>
+
+<script>
+document.querySelector("form").addEventListener("submit", function(){
+  setTimeout(showPopup, 1000);
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* FIX FOOTER */
+body{
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+/* BACKGROUND */
+.section{
+  flex:1;
+  padding-top:100px;
+  background:linear-gradient(rgba(2,6,23,0.85), rgba(2,6,23,0.85)),
+  url("https://images.unsplash.com/photo-1523240795612-9a054b0db644") center/cover;
+}
+
+/* GRID */
+.row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+  margin-bottom:60px;
+}
+
+/* REVERSE */
+.row.reverse{
+  direction:rtl;
+}
+.row.reverse div{
+  direction:ltr;
+}
+
+/* IMAGE */
+.row img{
+  width:100%;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.row img:hover{
+  transform:scale(1.05);
+}
+
+/* TEXT */
+.row p{
+  line-height:1.7;
+  color:#E2E8F0;
+}
+
+/* TITLE */
+h1{
+  margin-bottom:40px;
+  color:#38BDF8;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .row{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+
+</head>
+<body>
+
+ <input type="checkbox" id="menu-toggle">
+
+<header class="header">
+  <nav class="nav container">
+
+    <h2 class="logo">Abel</h2>
+
+    <label for="menu-toggle" class="menu-btn">☰</label>
+
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="production.html">Production</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<section class="section container">
+
+<h1>Supporting Students</h1>
+
+<!-- ROW 1 -->
+<div class="row">
+  <div>
+    <p>
+      As one of the top 3 students in my section, I take responsibility not only for my own success 
+      but also for helping others achieve better results. I support my classmates by explaining 
+      lessons in a simple and clear way, especially when topics are difficult or confusing. 
+      By sharing knowledge and helping others understand, I contribute to improving overall 
+      academic performance in our class.
+    </p>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="Students Learning">
+  </div>
+</div>
+
+<!-- ROW 2 -->
+<div class="row reverse">
+  <div>
+    <p>
+      I also help students prepare for exams by guiding them on how to study effectively, 
+      manage their time, and focus on important topics. I encourage group discussions and 
+      revision sessions, where we work together to solve problems and review lessons. 
+      This teamwork helps students gain confidence and perform better in their exams.
+    </p>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Group Study">
+  </div>
+</div>
+
+<!-- ROW 3 -->
+<div class="row">
+  <div>
+    <p>
+      Beyond academics, I promote teamwork and cooperation among students. I believe learning 
+      is stronger when we support each other. By creating a positive and encouraging environment, 
+      I help students feel comfortable asking questions and sharing ideas. My goal is to see 
+      everyone succeed and grow together, both in education and in life.
+    </p>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Teamwork">
+  </div>
+</div>
+
+</section>
+
+<footer>
+  <p>© 2026 Abel Meseganaw</p>
+</footer>
+
+</body>
+</html>
